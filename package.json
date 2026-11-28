@@ -8,7 +8,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "format": "oxfmt",
-    "start": "npm run dev"
+    "start": "npm run build && vite preview"
   },
   "dependencies": {
     "motion": "^13.1.1",

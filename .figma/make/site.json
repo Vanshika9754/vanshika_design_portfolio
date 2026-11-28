@@ -1,0 +1,10 @@
+{
+  "description": "Showcase professional portfolios with animated, interactive pages featuring realistic human photos to engage clients and highlight skills effectively.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
